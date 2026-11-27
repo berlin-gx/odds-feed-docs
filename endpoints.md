@@ -45,7 +45,7 @@ All filters are optional. `status` is `live`, `upcoming` or `closed`. Events com
 ```json
 {"data":[{"id":"34567890","name":"India v Australia","sport":{"id":"4","name":"Cricket"},
   "competition":{"id":"101480","name":"Test Series"},"startTime":"2026-11-28T04:00:00Z",
-  "status":"live","marketCount":24}]}
+  "status":"live"}]}
 ```
 
 ## One event
